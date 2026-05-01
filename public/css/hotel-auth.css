@@ -1,0 +1,192 @@
+/* --- Variabel Global --- */
+:root {
+    --primary-red: #c0392b;
+    --primary-dark: #1a1a1a;
+    --text-muted: #64748b;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- Kontainer Utama (Centering & Background) --- */
+.hotel-auth-container {
+    background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.72)),
+                url('../images/fotohotel.jpeg') no-repeat center center fixed !important;
+    background-size: cover !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 24px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- Kartu Putih Elegan (Glassmorphism) --- */
+.hotel-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 24px;
+    padding: 3rem 2.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Header Identitas Brand --- */
+.hotel-brand {
+    font-weight: 900;
+    color: var(--primary-dark);
+    text-align: center;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    /* UPDATE: Memberikan spasi agar nama hotel terlihat eksklusif */
+    letter-spacing: 1px !important;
+    margin-bottom: 0.25rem;
+}
+
+.hotel-brand i { color: var(--primary-red); }
+
+.hotel-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    /* UPDATE: Spasi lebar untuk kesan premium */
+    letter-spacing: 2.2px !important;
+    margin-bottom: 2.5rem;
+}
+
+/* --- Group Input & Label --- */
+.hotel-input-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.hotel-input-group label {
+    display: block;
+    font-weight: 700;
+    color: #334155;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+    /* UPDATE: Sedikit spasi agar label tidak padat */
+    letter-spacing: 0.5px !important;
+}
+
+/* --- Input Field Modern --- */
+.hotel-input {
+    width: 100% !important;
+    padding: 12px 16px !important;
+    border-radius: 12px !important;
+    border: 1px solid #e2e8f0 !important;
+    background: #f8fafc !important;
+    font-size: 0.9rem !important;
+    transition: var(--transition);
+    color: var(--primary-dark);
+    /* UPDATE: Agar teks yang diketik tamu lebih mudah dibaca */
+    letter-spacing: 0.5px !important;
+}
+
+.hotel-input:focus {
+    border-color: var(--primary-red) !important;
+    box-shadow: 0 0 0 4px rgba(192, 57, 43, 0.1) !important;
+    background: #ffffff !important;
+    outline: none;
+}
+
+/* --- International Phone Input --- */
+.iti {
+    width: 100% !important;
+    display: block !important;
+    margin-top: 0.25rem;
+}
+
+.iti input,
+.iti input[type=tel],
+.hotel-input.iti__input {
+    padding-left: 100px !important;
+    width: 100% !important;
+    letter-spacing: 1px !important;
+}
+
+.iti__selected-dial-code {
+    font-weight: 700 !important;
+    color: var(--primary-dark) !important;
+    margin-left: 4px !important;
+    letter-spacing: 0.5px;
+}
+
+/* --- Tombol Utama --- */
+.btn-hotel-primary {
+    background: var(--primary-dark) !important;
+    color: #ffffff !important;
+    width: 100% !important;
+    padding: 15px !important;
+    border-radius: 14px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase;
+    /* UPDATE: Memberikan kesan tegas pada tombol aksi */
+    letter-spacing: 2.5px !important;
+    font-size: 0.85rem;
+    border: none !important;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-hotel-primary:hover {
+    background: var(--primary-red) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(192, 57, 43, 0.4);
+}
+
+/* --- Notifikasi Inline --- */
+.hotel-notify-inline {
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    /* UPDATE: Menjaga konsistensi pesan peringatan */
+    letter-spacing: 0.8px !important;
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    animation: fadeInSlide 0.3s ease forwards;
+}
+
+/* --- Links & Footer --- */
+.hotel-link-small {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--primary-red);
+    text-decoration: none;
+    transition: var(--transition);
+    letter-spacing: 0.2px;
+}
+
+.hotel-footer-text {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    /* UPDATE: Agar teks penutup tidak menumpuk */
+    letter-spacing: 1.5px !important;
+}
+
+/* --- Responsif Mobile --- */
+@media (max-width: 480px) {
+    .hotel-card {
+        padding: 2rem 1.5rem;
+    }
+    .hotel-brand { font-size: 1.4rem; }
+}
